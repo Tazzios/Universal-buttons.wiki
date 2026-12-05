@@ -1,5 +1,20 @@
 # Examples
 
+## Ready-made example buttons
+
+The folder [Example buttons](https://github.com/Tazzios/Universal-buttons/tree/main/Example%20buttons) in the repository has buttons you can [import](Export-and-import) directly:
+
+| File | Buttons |
+|---|---|
+| `universalbuttons-bootstrap-Block.EN.json` | Alert: Bootstrap alert block with type, optional title and text |
+| `universalbuttons-bootstrap-Collapsible block.EN.json` | Collapsible block: Bootstrap card that opens and closes, with colour |
+| `universalbuttons-joomlaworks-AllVideos.EN.json` | AllVideos (JoomlaWorks): `{youtube}ID\|width\|height\|autoplay{/youtube}` and other providers |
+| `universalbuttons-joomlashack-TabsAndSliders.EN.json` | Tabs and Slider (Joomlashack Tabs and Sliders) |
+| `universalbuttons-2ClickOpenStreetMap.EN.json` | 2 Click OpenStreetMap (Kubik-Rubik): `{map}URL\|preview\|width\|height\|title{/map}` |
+| `universalbuttons-Tazzios-CBlistprofile.EN.json` / `.NL.json` | Community Builder profile and list (see below) |
+
+A new install starts with the Alert and Collapsible block buttons.
+
 ## Community Builder profile by username
 
 Shows one or more CB profiles with the [cbprofile content plugin](https://github.com/Tazzios/cbmodulecontent/wiki/Content-plugin).

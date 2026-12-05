@@ -12,6 +12,8 @@
 3. Go to **System → Manage → Plugins**, search for **Button - Universal buttons** and enable it.
 4. Open the plugin to add your buttons (see [Configuring buttons](Configuring-buttons)).
 
+A new install starts with two buttons: **Alert** and **Collapsible block**. More ready-made buttons are in the folder [Example buttons](https://github.com/Tazzios/Universal-buttons/tree/main/Example%20buttons); see [Examples](Examples).
+
 ## Update
 
 Install the new zip over the old version, as above. Your buttons are kept: they are stored in the plugin settings, not in the files.

@@ -21,6 +21,8 @@ The export takes the buttons as they are in the form, **including changes that a
 3. Click **Choose file...** and choose a file made with Export.
 4. The settings are saved automatically and the page reloads with the imported buttons.
 
+Ready-made files to import are in the folder [Example buttons](https://github.com/Tazzios/Universal-buttons/tree/main/Example%20buttons); see [Examples](Examples).
+
 ### Buttons with the same name
 
 When you **add** buttons and the file contains buttons whose name already exists (ignoring case and surrounding spaces), nothing is saved yet. The panel lists those names and offers:
