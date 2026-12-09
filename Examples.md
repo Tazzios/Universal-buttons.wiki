@@ -30,7 +30,7 @@ Shows one or more CB profiles with the [cbprofile content plugin](https://github
 
 | # | Label | Field type | Settings |
 |---|---|---|---|
-| %1 | Users | Database list (multiple) | Separator `\|`, searchable, required. Query below. |
+| %1 | Users | Database list (multiple) | Separator `\|`, order of checking, searchable, required. Query below. |
 | %2 | Layout | List | Options below, not required. |
 | %3 | Image size | Text field | Not required. |
 
