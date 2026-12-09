@@ -20,7 +20,7 @@ Typical uses:
 ## Features
 
 - Any number of buttons, each with its own label, icon and user groups.
-- Variable field types: text field, text area, list, list (multiple), database list, database list (multiple).
+- Variable field types: text field, text area, list, list (multiple), database list, database list (multiple) (optionally in the order of checking).
 - Searchable lists and required fields.
 - [Optional parts](Optional-parts) with `[[ ]]`: left out when a variable is empty.
 - [Icon picker](Icons) with the TinyMCE icons.

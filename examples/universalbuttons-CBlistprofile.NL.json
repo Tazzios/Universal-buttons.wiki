@@ -19,6 +19,7 @@
           "listoptions": "",
           "query": "SELECT username AS value, CONCAT(name, ' (', username, ')') AS text FROM #__users WHERE block = 0 ORDER BY name",
           "separator": "|",
+          "ordered": "1",
           "searchable": "1",
           "variabledefault": "",
           "required": "1"
