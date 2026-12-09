@@ -22,9 +22,9 @@ Each variable of a dialog button becomes an input field in the dialog. The first
 | Text field | One line of text. | – |
 | Text area | Several lines of text. | – |
 | List | Choose one option. | List options |
-| List (multiple) | Choose several options (checkboxes). | List options, Separator |
+| List (multiple) | Choose several options (checkboxes). | List options, Separator, Order of checking |
 | Database list | Choose one option from a database query. | Query |
-| Database list (multiple) | Choose several options from a database query (checkboxes). | Query, Separator |
+| Database list (multiple) | Choose several options from a database query (checkboxes). | Query, Separator, Order of checking |
 
 ### List options
 
@@ -42,6 +42,10 @@ A line `=(default)` gives an option with an empty value, useful together with [o
 ### Separator
 
 For the multiple types: placed between the chosen values, for example `,` or `|`. Example: with separator `|` and the options `admin` and `Bert` chosen, `%1` becomes `admin|Bert`.
+
+### Order of checking
+
+For the multiple types: yes or no, default no. With no, the chosen values are inserted in the order of the options. With yes, they are inserted in the order in which they were checked: unchecking a value removes it, and checking it again puts it at the end. Values in the default value start in the order given there (only values that exist as an option). Example: with separator `|`, checking `Bert` first and then `admin` gives `Bert|admin`.
 
 ### Query
 
